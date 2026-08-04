@@ -2,7 +2,7 @@
 
 **Automated trading software for global electronic markets.**
 
-ExitFinded is an independent, self-funded technology business founded in 2021.
+ExitFinded is an independent, self-funded technology business founded in December 2021.
 We develop and operate proprietary software for automated trading on global
 electronic markets — from exchange connectivity and market-data infrastructure
 to strategy execution and monitoring.
